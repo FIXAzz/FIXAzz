@@ -1,5 +1,7 @@
 # Dzhavad Turabov
 
+Full-Stack Developer | Information Security
+
 ## Education
 
 **Financial University under the Government of the Russian Federation** · 2022–2026  
