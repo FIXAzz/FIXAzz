@@ -12,6 +12,10 @@ Specialization in Security of Automated Systems in the Financial and Banking Sec
 
 **Backend Developer, Olimpiyskiy Multifunctional Complex** · April 2026–Present
 
+**Researcher, Institute of Digital Technologies — Financial University under the Government of the Russian Federation** · January 2026–Present
+
+Economic Systems Modeling · Machine Learning · Financial Simulations · Scientific Research
+
 ## Certifications
 
 - Fundamentals of Industrial Programming · Yandex Lyceum · 2020–2021. [Certificate](https://lms.yandex.ru/certificate/check/?certNumber=210231747&lastName=%D0%A2%D1%83%D1%80%D0%B0%D0%B1%D0%BE%D0%B2)
